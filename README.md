@@ -13,4 +13,7 @@ Practical guides for agency onboarding, creative production scope, and paid sear
 - [Agency Budget Authority Review](docs/agency-budget-authority-review.md)
 - [Agency Deliverable Acceptance Matrix](docs/agency-deliverable-acceptance-matrix.md)
 - [Third-Party Account Ownership Review](docs/third-party-account-ownership-review.md)
+- [Agency Change Request Review](docs/agency-change-request-review.md)
+- [Agency Reporting Sample Assessment](docs/agency-reporting-sample-assessment.md)
+- [Agency Service Continuity Tabletop](docs/agency-service-continuity-tabletop.md)
 <!-- github-publisher:index:end -->
