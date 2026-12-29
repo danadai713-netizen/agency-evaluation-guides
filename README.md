@@ -16,4 +16,7 @@ Practical guides for agency onboarding, creative production scope, and paid sear
 - [Agency Change Request Review](docs/agency-change-request-review.md)
 - [Agency Reporting Sample Assessment](docs/agency-reporting-sample-assessment.md)
 - [Agency Service Continuity Tabletop](docs/agency-service-continuity-tabletop.md)
+- [Agency Fee Reconciliation Review](docs/agency-fee-reconciliation-review.md)
+- [Agency Reference Interview Guide](docs/agency-reference-interview-guide.md)
+- [Vendor Risk Evidence Register](docs/vendor-risk-evidence-register.md)
 <!-- github-publisher:index:end -->
