@@ -10,4 +10,7 @@ Practical guides for agency onboarding, creative production scope, and paid sear
 - [Agency Credential Evidence Record](docs/agency-credential-evidence-record.md)
 - [Agency Vendor Due Diligence Review](docs/agency-vendor-due-diligence-review.md)
 - [Vendor Service Exit Plan](docs/vendor-service-exit-plan.md)
+- [Agency Budget Authority Review](docs/agency-budget-authority-review.md)
+- [Agency Deliverable Acceptance Matrix](docs/agency-deliverable-acceptance-matrix.md)
+- [Third-Party Account Ownership Review](docs/third-party-account-ownership-review.md)
 <!-- github-publisher:index:end -->
