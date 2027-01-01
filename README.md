@@ -22,4 +22,7 @@ Practical guides for agency onboarding, creative production scope, and paid sear
 - [Agency Reporting Sample Evaluation](docs/agency-reporting-sample-evaluation.md)
 - [Agency Scope Assumption Workshop](docs/agency-scope-assumption-workshop.md)
 - [Agency Transition Rehearsal](docs/agency-transition-rehearsal.md)
+- [Agency Deliverable Acceptance Test](docs/agency-deliverable-acceptance-test.md)
+- [Agency Escalation Route Exercise](docs/agency-escalation-route-exercise.md)
+- [Agency Subcontractor Responsibility Review](docs/agency-subcontractor-responsibility-review.md)
 <!-- github-publisher:index:end -->
