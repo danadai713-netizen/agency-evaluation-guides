@@ -19,4 +19,7 @@ Practical guides for agency onboarding, creative production scope, and paid sear
 - [Agency Fee Reconciliation Review](docs/agency-fee-reconciliation-review.md)
 - [Agency Reference Interview Guide](docs/agency-reference-interview-guide.md)
 - [Vendor Risk Evidence Register](docs/vendor-risk-evidence-register.md)
+- [Agency Reporting Sample Evaluation](docs/agency-reporting-sample-evaluation.md)
+- [Agency Scope Assumption Workshop](docs/agency-scope-assumption-workshop.md)
+- [Agency Transition Rehearsal](docs/agency-transition-rehearsal.md)
 <!-- github-publisher:index:end -->
